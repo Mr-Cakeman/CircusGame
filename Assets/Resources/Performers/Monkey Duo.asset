@@ -1,0 +1,26 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 907c1efe3da792a4995c1985b562d527, type: 3}
+  m_Name: Monkey Duo
+  m_EditorClassIdentifier: Assembly-CSharp::Performer
+  name: Monkey Duo
+  type: 0
+  description: OO OO AA AA
+  icon: {fileID: 21300000, guid: b5d90ee0dabf90b4ba20bd08262636b1, type: 3}
+  modifiers: []
+  riskLevel: 16
+  hypeLevel: 19
+  moraleLevel: 0
+  price: 17
+  rentPrice: 2
+  state: 4
+  index: -1

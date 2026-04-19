@@ -1,0 +1,2483 @@
+fileFormatVersion: 2
+guid: d7db4a132ca06c748b93685f74c87c1c
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 5621579139578706244
+    second: Lys_cirkusby_0
+  - first:
+      213: -4948965867443510948
+    second: Lys_cirkusby_1
+  - first:
+      213: -7270964469771468402
+    second: Lys_cirkusby_2
+  - first:
+      213: -3578855096587916732
+    second: Lys_cirkusby_3
+  - first:
+      213: -5834072744035379440
+    second: Lys_cirkusby_4
+  - first:
+      213: -21892682248356511
+    second: Lys_cirkusby_5
+  - first:
+      213: -4907909541184606324
+    second: Lys_cirkusby_6
+  - first:
+      213: 5072673736372308212
+    second: Lys_cirkusby_7
+  - first:
+      213: 6882751121747442405
+    second: Lys_cirkusby_8
+  - first:
+      213: 8404950862927156979
+    second: Lys_cirkusby_9
+  - first:
+      213: -3014012474283469315
+    second: Lys_cirkusby_10
+  - first:
+      213: 1263592990345508620
+    second: Lys_cirkusby_11
+  - first:
+      213: -2565683831631871807
+    second: Lys_cirkusby_12
+  - first:
+      213: 638011821749702936
+    second: Lys_cirkusby_13
+  - first:
+      213: 4852909062827488914
+    second: Lys_cirkusby_14
+  - first:
+      213: -1671066767835968684
+    second: Lys_cirkusby_15
+  - first:
+      213: 5732633270906567534
+    second: Lys_cirkusby_16
+  - first:
+      213: -7607475943496928951
+    second: Lys_cirkusby_17
+  - first:
+      213: 355351080428605924
+    second: Lys_cirkusby_18
+  - first:
+      213: 183000264490604129
+    second: Lys_cirkusby_19
+  - first:
+      213: -3814997868232894378
+    second: Lys_cirkusby_20
+  - first:
+      213: 7610298275287711453
+    second: Lys_cirkusby_21
+  - first:
+      213: -342355104726469146
+    second: Lys_cirkusby_22
+  - first:
+      213: 6149512408822603782
+    second: Lys_cirkusby_23
+  - first:
+      213: -2549448768398086496
+    second: Lys_cirkusby_24
+  - first:
+      213: 4716700375137951436
+    second: Lys_cirkusby_25
+  - first:
+      213: -3248243908153490976
+    second: Lys_cirkusby_26
+  - first:
+      213: 2290775184661812220
+    second: Lys_cirkusby_27
+  - first:
+      213: -2814988045555444677
+    second: Lys_cirkusby_28
+  - first:
+      213: -6930795962663069860
+    second: Lys_cirkusby_29
+  - first:
+      213: -2911184826399080458
+    second: Lys_cirkusby_30
+  - first:
+      213: -716827732828000506
+    second: Lys_cirkusby_31
+  - first:
+      213: 7208096509381939778
+    second: Lys_cirkusby_32
+  - first:
+      213: -3946019756728975986
+    second: Lys_cirkusby_33
+  - first:
+      213: 7256839622937516608
+    second: Lys_cirkusby_34
+  - first:
+      213: -7151041793230730823
+    second: Lys_cirkusby_35
+  - first:
+      213: 98669007478402710
+    second: Lys_cirkusby_36
+  - first:
+      213: -8983810543171788372
+    second: Lys_cirkusby_37
+  - first:
+      213: 5551477720448866044
+    second: Lys_cirkusby_38
+  - first:
+      213: -9066115747494566246
+    second: Lys_cirkusby_39
+  - first:
+      213: 4000857624691794915
+    second: Lys_cirkusby_40
+  - first:
+      213: -4110889227017923043
+    second: Lys_cirkusby_41
+  - first:
+      213: 6638270166730490275
+    second: Lys_cirkusby_42
+  - first:
+      213: -1149034790828113800
+    second: Lys_cirkusby_43
+  - first:
+      213: -3398864831527578082
+    second: Lys_cirkusby_44
+  - first:
+      213: -2540360674090765818
+    second: Lys_cirkusby_45
+  - first:
+      213: 4472644876548504685
+    second: Lys_cirkusby_46
+  - first:
+      213: -382092441480404609
+    second: Lys_cirkusby_47
+  - first:
+      213: -6086820685055571534
+    second: Lys_cirkusby_48
+  - first:
+      213: 3787779456176665462
+    second: Lys_cirkusby_49
+  - first:
+      213: -4849328182749746438
+    second: Lys_cirkusby_50
+  - first:
+      213: 5870195957556615713
+    second: Lys_cirkusby_51
+  - first:
+      213: 5285992585216376613
+    second: Lys_cirkusby_52
+  - first:
+      213: 3139854404189858354
+    second: Lys_cirkusby_53
+  - first:
+      213: 5070910371251625478
+    second: Lys_cirkusby_54
+  - first:
+      213: -6631809196552035933
+    second: Lys_cirkusby_55
+  - first:
+      213: 5298880806323245269
+    second: Lys_cirkusby_56
+  - first:
+      213: 6863918910519252651
+    second: Lys_cirkusby_57
+  - first:
+      213: 2802443318612491709
+    second: Lys_cirkusby_58
+  - first:
+      213: -533850574826788381
+    second: Lys_cirkusby_59
+  - first:
+      213: 1308288889431010344
+    second: Lys_cirkusby_60
+  - first:
+      213: -5263756055503210118
+    second: Lys_cirkusby_61
+  - first:
+      213: 261329658297785824
+    second: Lys_cirkusby_62
+  - first:
+      213: -1014128341537217133
+    second: Lys_cirkusby_63
+  - first:
+      213: -5120499483027673863
+    second: Lys_cirkusby_64
+  - first:
+      213: 402208379223861027
+    second: Lys_cirkusby_65
+  - first:
+      213: -8802242775629575981
+    second: Lys_cirkusby_66
+  - first:
+      213: 1110642887199353571
+    second: Lys_cirkusby_67
+  - first:
+      213: 2894266426456313773
+    second: Lys_cirkusby_68
+  - first:
+      213: 588783212892882828
+    second: Lys_cirkusby_69
+  - first:
+      213: 3864495648346745004
+    second: Lys_cirkusby_70
+  - first:
+      213: -6767702673538289006
+    second: Lys_cirkusby_71
+  - first:
+      213: -5587680120028586416
+    second: Lys_cirkusby_72
+  - first:
+      213: -2033212128447527416
+    second: Lys_cirkusby_73
+  - first:
+      213: -2716508297663202052
+    second: Lys_cirkusby_74
+  - first:
+      213: -6345267820497946296
+    second: Lys_cirkusby_75
+  - first:
+      213: 1128693963122034388
+    second: Lys_cirkusby_76
+  - first:
+      213: -1942817463447992442
+    second: Lys_cirkusby_77
+  - first:
+      213: -1911181452102064605
+    second: Lys_cirkusby_78
+  - first:
+      213: 390039409484535294
+    second: Lys_cirkusby_79
+  - first:
+      213: -2785862511936097582
+    second: Lys_cirkusby_80
+  - first:
+      213: -207605987479548215
+    second: Lys_cirkusby_81
+  - first:
+      213: -8341651189588261647
+    second: Lys_cirkusby_82
+  - first:
+      213: -672249080218477650
+    second: Lys_cirkusby_83
+  - first:
+      213: -603091238602728496
+    second: Lys_cirkusby_84
+  - first:
+      213: -6667476635818713102
+    second: Lys_cirkusby_85
+  - first:
+      213: 179516623432430629
+    second: Lys_cirkusby_86
+  - first:
+      213: 114638092189826405
+    second: Lys_cirkusby_87
+  - first:
+      213: 1613346716947773959
+    second: Lys_cirkusby_88
+  - first:
+      213: 3719689511727513716
+    second: Lys_cirkusby_89
+  - first:
+      213: -5936757196180840792
+    second: Lys_cirkusby_90
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 1
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Lys_cirkusby_0
+      rect:
+        serializedVersion: 2
+        x: 347
+        y: 904
+        width: 17
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 449b55b617cd30e40800000000000000
+      internalID: 5621579139578706244
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lys_cirkusby_1
+      rect:
+        serializedVersion: 2
+        x: 364
+        y: 905
+        width: 15
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c512f79a3cdb15bb0800000000000000
+      internalID: -4948965867443510948
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lys_cirkusby_2
+      rect:
+        serializedVersion: 2
+        x: 410
+        y: 906
+        width: 16
+        height: 28
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e8109c48658581b90800000000000000
+      internalID: -7270964469771468402
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lys_cirkusby_3
+      rect:
+        serializedVersion: 2
+        x: 411
+        y: 885
+        width: 16
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 44ae741504a555ec0800000000000000
+      internalID: -3578855096587916732
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lys_cirkusby_4
+      rect:
+        serializedVersion: 2
+        x: 425
+        y: 907
+        width: 15
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0179bf1efb5390fa0800000000000000
+      internalID: -5834072744035379440
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lys_cirkusby_5
+      rect:
+        serializedVersion: 2
+        x: 426
+        y: 886
+        width: 15
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 16df763b8b832bff0800000000000000
+      internalID: -21892682248356511
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lys_cirkusby_6
+      rect:
+        serializedVersion: 2
+        x: 347
+        y: 882
+        width: 18
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c8fe0f7864a93ebb0800000000000000
+      internalID: -4907909541184606324
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lys_cirkusby_7
+      rect:
+        serializedVersion: 2
+        x: 364
+        y: 883
+        width: 16
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4f8cce513e1c56640800000000000000
+      internalID: 5072673736372308212
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lys_cirkusby_8
+      rect:
+        serializedVersion: 2
+        x: 350
+        y: 842
+        width: 17
+        height: 28
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5ea7d29cda1748f50800000000000000
+      internalID: 6882751121747442405
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lys_cirkusby_9
+      rect:
+        serializedVersion: 2
+        x: 366
+        y: 843
+        width: 15
+        height: 28
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3f6d26b474264a470800000000000000
+      internalID: 8404950862927156979
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lys_cirkusby_10
+      rect:
+        serializedVersion: 2
+        x: 367
+        y: 817
+        width: 15
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: df5dcb1af931c26d0800000000000000
+      internalID: -3014012474283469315
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lys_cirkusby_11
+      rect:
+        serializedVersion: 2
+        x: 411
+        y: 842
+        width: 17
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c07b732412f298110800000000000000
+      internalID: 1263592990345508620
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lys_cirkusby_12
+      rect:
+        serializedVersion: 2
+        x: 427
+        y: 844
+        width: 15
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1c08e91162cd46cd0800000000000000
+      internalID: -2565683831631871807
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lys_cirkusby_13
+      rect:
+        serializedVersion: 2
+        x: 428
+        y: 820
+        width: 14
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 81114ed1f5caad800800000000000000
+      internalID: 638011821749702936
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lys_cirkusby_14
+      rect:
+        serializedVersion: 2
+        x: 499
+        y: 836
+        width: 11
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2963b11b41ff85340800000000000000
+      internalID: 4852909062827488914
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lys_cirkusby_15
+      rect:
+        serializedVersion: 2
+        x: 509
+        y: 838
+        width: 10
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 45b4d2bd0ad2fc8e0800000000000000
+      internalID: -1671066767835968684
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lys_cirkusby_16
+      rect:
+        serializedVersion: 2
+        x: 578
+        y: 829
+        width: 11
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e6bb8fb46976e8f40800000000000000
+      internalID: 5732633270906567534
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lys_cirkusby_17
+      rect:
+        serializedVersion: 2
+        x: 589
+        y: 830
+        width: 9
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 941398e7fe0dc6690800000000000000
+      internalID: -7607475943496928951
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lys_cirkusby_18
+      rect:
+        serializedVersion: 2
+        x: 616
+        y: 827
+        width: 11
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4e19f77cce57ee400800000000000000
+      internalID: 355351080428605924
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lys_cirkusby_19
+      rect:
+        serializedVersion: 2
+        x: 627
+        y: 828
+        width: 9
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 166d3ce55c52a8200800000000000000
+      internalID: 183000264490604129
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lys_cirkusby_20
+      rect:
+        serializedVersion: 2
+        x: 351
+        y: 816
+        width: 16
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6581b1dc6a76e0bc0800000000000000
+      internalID: -3814997868232894378
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lys_cirkusby_21
+      rect:
+        serializedVersion: 2
+        x: 412
+        y: 818
+        width: 17
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ddeba45d5f53d9960800000000000000
+      internalID: 7610298275287711453
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lys_cirkusby_22
+      rect:
+        serializedVersion: 2
+        x: 499
+        y: 823
+        width: 12
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6e5bcbb98d5bf3bf0800000000000000
+      internalID: -342355104726469146
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lys_cirkusby_23
+      rect:
+        serializedVersion: 2
+        x: 510
+        y: 824
+        width: 10
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6006abd44f4775550800000000000000
+      internalID: 6149512408822603782
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lys_cirkusby_24
+      rect:
+        serializedVersion: 2
+        x: 578
+        y: 817
+        width: 11
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0ae239a4ad98e9cd0800000000000000
+      internalID: -2549448768398086496
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lys_cirkusby_25
+      rect:
+        serializedVersion: 2
+        x: 589
+        y: 818
+        width: 9
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cce9c044006157140800000000000000
+      internalID: 4716700375137951436
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lys_cirkusby_26
+      rect:
+        serializedVersion: 2
+        x: 616
+        y: 815
+        width: 11
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0e14fae106bebe2d0800000000000000
+      internalID: -3248243908153490976
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lys_cirkusby_27
+      rect:
+        serializedVersion: 2
+        x: 627
+        y: 816
+        width: 9
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cf31c06b4e77acf10800000000000000
+      internalID: 2290775184661812220
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lys_cirkusby_28
+      rect:
+        serializedVersion: 2
+        x: 491
+        y: 767
+        width: 11
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b3452b979472fe8d0800000000000000
+      internalID: -2814988045555444677
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lys_cirkusby_29
+      rect:
+        serializedVersion: 2
+        x: 501
+        y: 768
+        width: 10
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c5791cafacdd0df90800000000000000
+      internalID: -6930795962663069860
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lys_cirkusby_30
+      rect:
+        serializedVersion: 2
+        x: 526
+        y: 768
+        width: 8
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6ffb9f213d46997d0800000000000000
+      internalID: -2911184826399080458
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lys_cirkusby_31
+      rect:
+        serializedVersion: 2
+        x: 534
+        y: 770
+        width: 10
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 60f63a399f05d06f0800000000000000
+      internalID: -716827732828000506
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lys_cirkusby_32
+      rect:
+        serializedVersion: 2
+        x: 675
+        y: 776
+        width: 9
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 242917cc59d480460800000000000000
+      internalID: 7208096509381939778
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lys_cirkusby_33
+      rect:
+        serializedVersion: 2
+        x: 675
+        y: 768
+        width: 10
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e8dfe7b20fbec39c0800000000000000
+      internalID: -3946019756728975986
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lys_cirkusby_34
+      rect:
+        serializedVersion: 2
+        x: 683
+        y: 776
+        width: 10
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 04a9b2d403975b460800000000000000
+      internalID: 7256839622937516608
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lys_cirkusby_35
+      rect:
+        serializedVersion: 2
+        x: 684
+        y: 768
+        width: 9
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9b9828c706562cc90800000000000000
+      internalID: -7151041793230730823
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lys_cirkusby_36
+      rect:
+        serializedVersion: 2
+        x: 347
+        y: 733
+        width: 18
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 69e271580fa8e5100800000000000000
+      internalID: 98669007478402710
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lys_cirkusby_37
+      rect:
+        serializedVersion: 2
+        x: 364
+        y: 734
+        width: 18
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ca126d4c8e7135380800000000000000
+      internalID: -8983810543171788372
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lys_cirkusby_38
+      rect:
+        serializedVersion: 2
+        x: 417
+        y: 735
+        width: 17
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cf699d1e29fca0d40800000000000000
+      internalID: 5551477720448866044
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lys_cirkusby_39
+      rect:
+        serializedVersion: 2
+        x: 432
+        y: 736
+        width: 16
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a96e20213cfae2280800000000000000
+      internalID: -9066115747494566246
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lys_cirkusby_40
+      rect:
+        serializedVersion: 2
+        x: 491
+        y: 745
+        width: 11
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3e3eaacefc6e58730800000000000000
+      internalID: 4000857624691794915
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lys_cirkusby_41
+      rect:
+        serializedVersion: 2
+        x: 502
+        y: 747
+        width: 9
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d16dd98470033f6c0800000000000000
+      internalID: -4110889227017923043
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lys_cirkusby_42
+      rect:
+        serializedVersion: 2
+        x: 525
+        y: 748
+        width: 10
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3a14b0bab8fdf1c50800000000000000
+      internalID: 6638270166730490275
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lys_cirkusby_43
+      rect:
+        serializedVersion: 2
+        x: 534
+        y: 749
+        width: 9
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 870002212fecd00f0800000000000000
+      internalID: -1149034790828113800
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lys_cirkusby_44
+      rect:
+        serializedVersion: 2
+        x: 576
+        y: 740
+        width: 15
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e161b35917ec4d0d0800000000000000
+      internalID: -3398864831527578082
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lys_cirkusby_45
+      rect:
+        serializedVersion: 2
+        x: 591
+        y: 740
+        width: 13
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 602b2732d63debcd0800000000000000
+      internalID: -2540360674090765818
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lys_cirkusby_46
+      rect:
+        serializedVersion: 2
+        x: 619
+        y: 738
+        width: 15
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d6cf42171d6021e30800000000000000
+      internalID: 4472644876548504685
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lys_cirkusby_47
+      rect:
+        serializedVersion: 2
+        x: 634
+        y: 739
+        width: 13
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f71e23ae2f882baf0800000000000000
+      internalID: -382092441480404609
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lys_cirkusby_48
+      rect:
+        serializedVersion: 2
+        x: 676
+        y: 745
+        width: 7
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2b943c716d4478ba0800000000000000
+      internalID: -6086820685055571534
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lys_cirkusby_49
+      rect:
+        serializedVersion: 2
+        x: 682
+        y: 746
+        width: 8
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 673beecc855e09430800000000000000
+      internalID: 3787779456176665462
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lys_cirkusby_50
+      rect:
+        serializedVersion: 2
+        x: 724
+        y: 738
+        width: 18
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: afa29ebe5b9b3bcb0800000000000000
+      internalID: -4849328182749746438
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lys_cirkusby_51
+      rect:
+        serializedVersion: 2
+        x: 347
+        y: 710
+        width: 19
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 12a981c2f10277150800000000000000
+      internalID: 5870195957556615713
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lys_cirkusby_52
+      rect:
+        serializedVersion: 2
+        x: 365
+        y: 712
+        width: 17
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 52fbb27ff3e9b5940800000000000000
+      internalID: 5285992585216376613
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lys_cirkusby_53
+      rect:
+        serializedVersion: 2
+        x: 418
+        y: 713
+        width: 16
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 23aae28e1f0039b20800000000000000
+      internalID: 3139854404189858354
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lys_cirkusby_54
+      rect:
+        serializedVersion: 2
+        x: 434
+        y: 715
+        width: 15
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 60e1c46ad1e7f5640800000000000000
+      internalID: 5070910371251625478
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lys_cirkusby_55
+      rect:
+        serializedVersion: 2
+        x: 576
+        y: 725
+        width: 15
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3a1e85d2ca417f3a0800000000000000
+      internalID: -6631809196552035933
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lys_cirkusby_56
+      rect:
+        serializedVersion: 2
+        x: 591
+        y: 722
+        width: 13
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5d05808c408698940800000000000000
+      internalID: 5298880806323245269
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lys_cirkusby_57
+      rect:
+        serializedVersion: 2
+        x: 619
+        y: 723
+        width: 15
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ba6169ce1e9814f50800000000000000
+      internalID: 6863918910519252651
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lys_cirkusby_58
+      rect:
+        serializedVersion: 2
+        x: 634
+        y: 724
+        width: 13
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dbd701da95744e620800000000000000
+      internalID: 2802443318612491709
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lys_cirkusby_59
+      rect:
+        serializedVersion: 2
+        x: 676
+        y: 733
+        width: 8
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3e9af4c0bb16798f0800000000000000
+      internalID: -533850574826788381
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lys_cirkusby_60
+      rect:
+        serializedVersion: 2
+        x: 683
+        y: 734
+        width: 7
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 82c202630d9f72210800000000000000
+      internalID: 1308288889431010344
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lys_cirkusby_61
+      rect:
+        serializedVersion: 2
+        x: 724
+        y: 726
+        width: 10
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a797b6f81c163f6b0800000000000000
+      internalID: -5263756055503210118
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lys_cirkusby_62
+      rect:
+        serializedVersion: 2
+        x: 733
+        y: 727
+        width: 9
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0ed1d1c80fd60a300800000000000000
+      internalID: 261329658297785824
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lys_cirkusby_63
+      rect:
+        serializedVersion: 2
+        x: 757
+        y: 729
+        width: 11
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 395a40e75a71de1f0800000000000000
+      internalID: -1014128341537217133
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lys_cirkusby_64
+      rect:
+        serializedVersion: 2
+        x: 799
+        y: 728
+        width: 8
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9fc609989d450f8b0800000000000000
+      internalID: -5120499483027673863
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lys_cirkusby_65
+      rect:
+        serializedVersion: 2
+        x: 806
+        y: 728
+        width: 7
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 327e251d36ee49500800000000000000
+      internalID: 402208379223861027
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lys_cirkusby_66
+      rect:
+        serializedVersion: 2
+        x: 820
+        y: 728
+        width: 15
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3d8c9d3f4d628d580800000000000000
+      internalID: -8802242775629575981
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lys_cirkusby_67
+      rect:
+        serializedVersion: 2
+        x: 999
+        y: 715
+        width: 10
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3eae4db42dbc96f00800000000000000
+      internalID: 1110642887199353571
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lys_cirkusby_68
+      rect:
+        serializedVersion: 2
+        x: 1013
+        y: 727
+        width: 10
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: daf844afaff7a2820800000000000000
+      internalID: 2894266426456313773
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lys_cirkusby_69
+      rect:
+        serializedVersion: 2
+        x: 757
+        y: 721
+        width: 11
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c87813e6637cb2800800000000000000
+      internalID: 588783212892882828
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lys_cirkusby_70
+      rect:
+        serializedVersion: 2
+        x: 799
+        y: 720
+        width: 8
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ca820c3315271a530800000000000000
+      internalID: 3864495648346745004
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lys_cirkusby_71
+      rect:
+        serializedVersion: 2
+        x: 806
+        y: 721
+        width: 7
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 292f946764a4412a0800000000000000
+      internalID: -6767702673538289006
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lys_cirkusby_72
+      rect:
+        serializedVersion: 2
+        x: 820
+        y: 720
+        width: 9
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 05e1f2f19829472b0800000000000000
+      internalID: -5587680120028586416
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lys_cirkusby_73
+      rect:
+        serializedVersion: 2
+        x: 828
+        y: 721
+        width: 7
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8068ed2775498c3e0800000000000000
+      internalID: -2033212128447527416
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lys_cirkusby_74
+      rect:
+        serializedVersion: 2
+        x: 852
+        y: 722
+        width: 11
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cfc326098160d4ad0800000000000000
+      internalID: -2716508297663202052
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lys_cirkusby_75
+      rect:
+        serializedVersion: 2
+        x: 862
+        y: 722
+        width: 11
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 849b082398411f7a0800000000000000
+      internalID: -6345267820497946296
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lys_cirkusby_76
+      rect:
+        serializedVersion: 2
+        x: 903
+        y: 721
+        width: 11
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4d6440ced2de9af00800000000000000
+      internalID: 1128693963122034388
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lys_cirkusby_77
+      rect:
+        serializedVersion: 2
+        x: 913
+        y: 721
+        width: 10
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 687c1cb7fc9b905e0800000000000000
+      internalID: -1942817463447992442
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lys_cirkusby_78
+      rect:
+        serializedVersion: 2
+        x: 952
+        y: 721
+        width: 11
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 326242e589e1a75e0800000000000000
+      internalID: -1911181452102064605
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lys_cirkusby_79
+      rect:
+        serializedVersion: 2
+        x: 962
+        y: 721
+        width: 10
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ef59ab2c6c2b96500800000000000000
+      internalID: 390039409484535294
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lys_cirkusby_80
+      rect:
+        serializedVersion: 2
+        x: 1013
+        y: 718
+        width: 6
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2d2b8f63ec0a659d0800000000000000
+      internalID: -2785862511936097582
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lys_cirkusby_81
+      rect:
+        serializedVersion: 2
+        x: 1018
+        y: 720
+        width: 6
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9ce890f447f6e1df0800000000000000
+      internalID: -207605987479548215
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lys_cirkusby_82
+      rect:
+        serializedVersion: 2
+        x: 367
+        y: 522
+        width: 22
+        height: 112
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1f4806460708c3c80800000000000000
+      internalID: -8341651189588261647
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lys_cirkusby_83
+      rect:
+        serializedVersion: 2
+        x: 389
+        y: 522
+        width: 46
+        height: 114
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: eab9ef4f501bba6f0800000000000000
+      internalID: -672249080218477650
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lys_cirkusby_84
+      rect:
+        serializedVersion: 2
+        x: 435
+        y: 532
+        width: 7
+        height: 101
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0db1febb6b361a7f0800000000000000
+      internalID: -603091238602728496
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lys_cirkusby_85
+      rect:
+        serializedVersion: 2
+        x: 478
+        y: 598
+        width: 39
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2ff1fc5535d5873a0800000000000000
+      internalID: -6667476635818713102
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lys_cirkusby_86
+      rect:
+        serializedVersion: 2
+        x: 546
+        y: 541
+        width: 24
+        height: 105
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 524b7fafa65cd7200800000000000000
+      internalID: 179516623432430629
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lys_cirkusby_87
+      rect:
+        serializedVersion: 2
+        x: 570
+        y: 541
+        width: 39
+        height: 107
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 56df3baccb6479100800000000000000
+      internalID: 114638092189826405
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lys_cirkusby_88
+      rect:
+        serializedVersion: 2
+        x: 1131
+        y: 609
+        width: 57
+        height: 75
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 70af63b8a42c36610800000000000000
+      internalID: 1613346716947773959
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lys_cirkusby_89
+      rect:
+        serializedVersion: 2
+        x: 479
+        y: 535
+        width: 27
+        height: 64
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 470c34537edfe9330800000000000000
+      internalID: 3719689511727513716
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lys_cirkusby_90
+      rect:
+        serializedVersion: 2
+        x: 480
+        y: 528
+        width: 37
+        height: 72
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8ae95ebc8c66c9da0800000000000000
+      internalID: -5936757196180840792
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 5e97eb03825dee720800000000000000
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Lys_cirkusby_0: 5621579139578706244
+      Lys_cirkusby_1: -4948965867443510948
+      Lys_cirkusby_10: -3014012474283469315
+      Lys_cirkusby_11: 1263592990345508620
+      Lys_cirkusby_12: -2565683831631871807
+      Lys_cirkusby_13: 638011821749702936
+      Lys_cirkusby_14: 4852909062827488914
+      Lys_cirkusby_15: -1671066767835968684
+      Lys_cirkusby_16: 5732633270906567534
+      Lys_cirkusby_17: -7607475943496928951
+      Lys_cirkusby_18: 355351080428605924
+      Lys_cirkusby_19: 183000264490604129
+      Lys_cirkusby_2: -7270964469771468402
+      Lys_cirkusby_20: -3814997868232894378
+      Lys_cirkusby_21: 7610298275287711453
+      Lys_cirkusby_22: -342355104726469146
+      Lys_cirkusby_23: 6149512408822603782
+      Lys_cirkusby_24: -2549448768398086496
+      Lys_cirkusby_25: 4716700375137951436
+      Lys_cirkusby_26: -3248243908153490976
+      Lys_cirkusby_27: 2290775184661812220
+      Lys_cirkusby_28: -2814988045555444677
+      Lys_cirkusby_29: -6930795962663069860
+      Lys_cirkusby_3: -3578855096587916732
+      Lys_cirkusby_30: -2911184826399080458
+      Lys_cirkusby_31: -716827732828000506
+      Lys_cirkusby_32: 7208096509381939778
+      Lys_cirkusby_33: -3946019756728975986
+      Lys_cirkusby_34: 7256839622937516608
+      Lys_cirkusby_35: -7151041793230730823
+      Lys_cirkusby_36: 98669007478402710
+      Lys_cirkusby_37: -8983810543171788372
+      Lys_cirkusby_38: 5551477720448866044
+      Lys_cirkusby_39: -9066115747494566246
+      Lys_cirkusby_4: -5834072744035379440
+      Lys_cirkusby_40: 4000857624691794915
+      Lys_cirkusby_41: -4110889227017923043
+      Lys_cirkusby_42: 6638270166730490275
+      Lys_cirkusby_43: -1149034790828113800
+      Lys_cirkusby_44: -3398864831527578082
+      Lys_cirkusby_45: -2540360674090765818
+      Lys_cirkusby_46: 4472644876548504685
+      Lys_cirkusby_47: -382092441480404609
+      Lys_cirkusby_48: -6086820685055571534
+      Lys_cirkusby_49: 3787779456176665462
+      Lys_cirkusby_5: -21892682248356511
+      Lys_cirkusby_50: -4849328182749746438
+      Lys_cirkusby_51: 5870195957556615713
+      Lys_cirkusby_52: 5285992585216376613
+      Lys_cirkusby_53: 3139854404189858354
+      Lys_cirkusby_54: 5070910371251625478
+      Lys_cirkusby_55: -6631809196552035933
+      Lys_cirkusby_56: 5298880806323245269
+      Lys_cirkusby_57: 6863918910519252651
+      Lys_cirkusby_58: 2802443318612491709
+      Lys_cirkusby_59: -533850574826788381
+      Lys_cirkusby_6: -4907909541184606324
+      Lys_cirkusby_60: 1308288889431010344
+      Lys_cirkusby_61: -5263756055503210118
+      Lys_cirkusby_62: 261329658297785824
+      Lys_cirkusby_63: -1014128341537217133
+      Lys_cirkusby_64: -5120499483027673863
+      Lys_cirkusby_65: 402208379223861027
+      Lys_cirkusby_66: -8802242775629575981
+      Lys_cirkusby_67: 1110642887199353571
+      Lys_cirkusby_68: 2894266426456313773
+      Lys_cirkusby_69: 588783212892882828
+      Lys_cirkusby_7: 5072673736372308212
+      Lys_cirkusby_70: 3864495648346745004
+      Lys_cirkusby_71: -6767702673538289006
+      Lys_cirkusby_72: -5587680120028586416
+      Lys_cirkusby_73: -2033212128447527416
+      Lys_cirkusby_74: -2716508297663202052
+      Lys_cirkusby_75: -6345267820497946296
+      Lys_cirkusby_76: 1128693963122034388
+      Lys_cirkusby_77: -1942817463447992442
+      Lys_cirkusby_78: -1911181452102064605
+      Lys_cirkusby_79: 390039409484535294
+      Lys_cirkusby_8: 6882751121747442405
+      Lys_cirkusby_80: -2785862511936097582
+      Lys_cirkusby_81: -207605987479548215
+      Lys_cirkusby_82: -8341651189588261647
+      Lys_cirkusby_83: -672249080218477650
+      Lys_cirkusby_84: -603091238602728496
+      Lys_cirkusby_85: -6667476635818713102
+      Lys_cirkusby_86: 179516623432430629
+      Lys_cirkusby_87: 114638092189826405
+      Lys_cirkusby_88: 1613346716947773959
+      Lys_cirkusby_89: 3719689511727513716
+      Lys_cirkusby_9: 8404950862927156979
+      Lys_cirkusby_90: -5936757196180840792
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
